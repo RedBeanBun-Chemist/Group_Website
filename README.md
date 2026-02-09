@@ -79,6 +79,61 @@ pip install mkdocs-material
 
 Those are a few of the basics, but there is lots more to explore. [This is a great resource from GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
+This is a Table.
+<table>
+<thead>
+<tr>
+<th>foo</th>
+<th>bar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>baz</td>
+<td>bim</td>
+</tr>
+</tbody>
+</table>
+
+| foo | bar |
+| --- | --- |
+| baz | bim |
+
+
+| abc | defghi |
+:-: | -----------:
+bar | baz
+
+| f\|oo  |
+| ------ |
+| b `\|` az |
+| b **\|** im |
+
+| abc | def |
+| --- | --- |
+| bar | baz |
+> bar
+
+<table>
+<thead>
+<tr>
+<th>abc</th>
+<th>def</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bar</td>
+<td>baz</td>
+</tr>
+<tr>
+<td>bar</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>bar</p>
+
 This material was developed by the RCDS team at ECRI.
 
 <!-- Images are similar but begin with an exclamation point ![ALT TEXT](URL) -->
