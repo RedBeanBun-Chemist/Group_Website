@@ -1,2 +1,6 @@
 site_name: My Group
+
 theme: material
+  font:
+    text: Roboto
+    
